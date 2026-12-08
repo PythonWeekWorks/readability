@@ -99,7 +99,7 @@ Grade 16+
 Then test your program from the exercise folder with:
 
 ```bash
-python test_readability.py
+python check_readability.py
 ```
 
 (use `python3` instead of `python` if that is how you run Python on your computer).
